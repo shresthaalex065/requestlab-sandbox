@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  --bg-void: #07090f;
+  --bg-surface: #0f1422;
+  --bg-elevated: #171e32;
+  --bg-inset: #0a0d17;
+  --edge: #ffffff;
+  --ink-primary: #f4f6fb;
+  --ink-secondary: #a5b0c7;
+  --ink-muted: #6e7b98;
+  --accent-signal: #38bdf8;
+  --accent-signal-hover: #7dd3fc;
+  --accent-cyan: #22d3ee;
+  --status-live: #34d399;
+  --on-accent: #04121d;
+}
